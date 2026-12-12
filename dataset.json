@@ -1,0 +1,14 @@
+[
+  {
+    "task": "Parse an AWS S3 bucket name from an S3 URI in the format s3://bucket-name/key/path",
+    "format": "regex"
+  },
+  {
+    "task": "Create a JSON policy document that allows an IAM user to read objects from a specific AWS S3 bucket",
+    "format": "json"
+  },
+  {
+    "task": "Write a Python function that takes an AWS region name and returns the corresponding S3 endpoint URL",
+    "format": "python"
+  }
+]
